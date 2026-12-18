@@ -18,8 +18,11 @@
   <a href="mailto:aladomateo@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white">
   </a>
-  <a href="https://website-mateo.vercel.app/">
+  <a href="https://mateoalado.com/">
     <img src="https://img.shields.io/badge/Website-4285F4?logo=googleearth&logoColor=white">
+  </a>
+  <a href="[https://website-mateo.vercel.app/](https://scholar.google.com/citations?view_op=list_works&hl=en&authuser=1&user=9OvSdLEAAAAJ&gmla=AD5itAq9wu8KKSr6XH1bsS_vBOv0IBjqfS3okhXYDlKytMfPNKHAcdkVopeX0nXSPXbncq_o9mTb5lRVpayTCiJWnheB2a7Ogfh7WL3VdWzsiX7pbTqCWr4)">
+    <img src="https://img.shields.io/badge/Google%20Scholar-4285F4?logo=googlescholar&logoColor=white">
   </a>
 
 </div>
